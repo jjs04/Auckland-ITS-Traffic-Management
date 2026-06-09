@@ -1,0 +1,168 @@
+<routes>
+
+    <!-- VEHICLE TYPES -->
+
+    <vType id="car"
+           accel="2.6"
+           decel="4.5"
+           sigma="0.5"
+           length="5"
+           maxSpeed="13.9"
+           color="blue"
+           laneChangeMode="512"/>
+
+    <vType id="bus"
+           accel="1.0"
+           decel="4.0"
+           sigma="0.5"
+           length="12"
+           maxSpeed="11"
+           color="red"
+           laneChangeMode="512"/>
+
+    <!-- ROUTES -->
+
+    <!-- STRAIGHT -->
+
+    <route id="north_south" edges="N2C C2S"/>
+    <route id="south_north" edges="S2C C2N"/>
+    <route id="east_west" edges="E2C C2W"/>
+    <route id="west_east" edges="W2C C2E"/>
+
+    <!-- LEFT MOVEMENTS -->
+
+    <route id="north_left" edges="N2C C2W"/>
+    <route id="south_left" edges="S2C C2E"/>
+    <route id="east_left" edges="E2C C2N"/>
+    <route id="west_left" edges="W2C C2S"/>
+
+    <!-- RIGHT MOVEMENTS -->
+
+    <route id="north_right" edges="N2C C2E"/>
+    <route id="south_right" edges="S2C C2W"/>
+    <route id="east_right" edges="E2C C2S"/>
+    <route id="west_right" edges="W2C C2N"/>
+
+    <!-- STRAIGHT FLOWS - LANE 0 -->
+
+    <flow id="car_ns_lane0"
+          type="car"
+          route="north_south"
+          begin="0"
+          end="600"
+          vehsPerHour="700"
+          departLane="0"/>
+
+    <flow id="car_ew_lane0"
+          type="car"
+          route="east_west"
+          begin="0"
+          end="600"
+          vehsPerHour="800"
+          departLane="0"/>
+
+    <!-- STRAIGHT FLOWS - LANE 1 -->
+
+    <flow id="car_ns_lane1"
+          type="car"
+          route="north_south"
+          begin="0"
+          end="600"
+          vehsPerHour="700"
+          departLane="1"/>
+
+    <flow id="car_ew_lane1"
+          type="car"
+          route="east_west"
+          begin="0"
+          end="600"
+          vehsPerHour="800"
+          departLane="1"/>
+
+    <!-- LEFT TURN FLOWS -->
+
+    <flow id="car_left_north"
+          type="car"
+          route="north_left"
+          begin="0"
+          end="600"
+          vehsPerHour="200"
+          departLane="0"/>
+
+    <flow id="car_left_south"
+          type="car"
+          route="south_left"
+          begin="0"
+          end="600"
+          vehsPerHour="200"
+          departLane="0"/>
+
+    <flow id="car_left_east"
+          type="car"
+          route="east_left"
+          begin="0"
+          end="600"
+          vehsPerHour="200"
+          departLane="0"/>
+
+    <flow id="car_left_west"
+          type="car"
+          route="west_left"
+          begin="0"
+          end="600"
+          vehsPerHour="200"
+          departLane="0"/>
+
+    <!-- RIGHT TURN FLOWS -->
+
+    <flow id="car_right_north"
+          type="car"
+          route="north_right"
+          begin="0"
+          end="600"
+          vehsPerHour="150"
+          departLane="1"/>
+
+    <flow id="car_right_south"
+          type="car"
+          route="south_right"
+          begin="0"
+          end="600"
+          vehsPerHour="150"
+          departLane="1"/>
+
+    <flow id="car_right_east"
+          type="car"
+          route="east_right"
+          begin="0"
+          end="600"
+          vehsPerHour="150"
+          departLane="1"/>
+
+    <flow id="car_right_west"
+          type="car"
+          route="west_right"
+          begin="0"
+          end="600"
+          vehsPerHour="150"
+          departLane="1"/>
+
+    <!-- BUS FLOWS -->
+
+    <flow id="bus_ns"
+          type="bus"
+          route="south_north"
+          begin="0"
+          end="600"
+          vehsPerHour="80"
+          departLane="0"/>
+
+    <flow id="bus_es"
+          type="bus"
+          route="east_right"
+          begin="0"
+          end="600"
+          vehsPerHour="40"
+          departLane="1"/>
+
+</routes>

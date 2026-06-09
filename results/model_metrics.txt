@@ -1,0 +1,2 @@
+MAE: 128.49 seconds
+R² Score: 0.437

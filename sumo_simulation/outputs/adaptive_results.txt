@@ -1,0 +1,3 @@
+Average Queue Length: 10.75 vehicles
+Simulation Duration: 600 seconds
+Control Strategy: Adaptive

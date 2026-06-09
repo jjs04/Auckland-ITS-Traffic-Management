@@ -1,0 +1,4 @@
+Strategy,Average_Queue_Length
+Fixed-Time,44.42
+Adaptive,10.75
+RL-Inspired,21.75

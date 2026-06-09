@@ -1,0 +1,16 @@
+﻿calendar_date,display_route_no,route_name,direction,service_start_time,time_display_hh24,time_period,runtime_scheduled_sec,runtime_actual_sec,travel_time_actual_sec,dwell_time_actual_sec,late_entry_to_sec,late_exit_to_sec,distance_m,delay_level,hour,peak_period,average_speed_kmh
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,0,72,72,0,124,130,551,Medium,5,Off-Peak,27.55
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,420,311,305,6,15,39,4671,Low,5,Off-Peak,54.06945338
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,300,144,120,24,-141,-105,2077,Low,5,Off-Peak,51.925
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,1140,649,613,36,-632,-626,10823,Low,5,Off-Peak,60.03513097
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,60,54,48,6,-638,-632,315,Low,5,Off-Peak,21
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,0,78,72,6,-560,-558,386,Low,5,Off-Peak,17.81538462
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,60,146,144,2,-474,-469,320,Low,5,Off-Peak,7.890410959
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,60,69,64,5,-465,-459,427,Low,5,Off-Peak,22.27826087
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:00:00,5,Morning,60,111,105,6,-414,,364,Low,5,Off-Peak,11.80540541
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:30:00,5,Morning,0,75,75,0,130,155,551,Medium,5,Off-Peak,26.448
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:30:00,5,Morning,420,371,346,25,81,91,4671,Medium,5,Off-Peak,45.32506739
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:30:00,5,Morning,300,141,131,10,-78,19,2077,Low,5,Off-Peak,53.02978723
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:30:00,5,Morning,1140,765,668,97,-453,-433,10823,Low,5,Off-Peak,50.93176471
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:30:00,5,Morning,60,71,51,20,-442,-426,315,Low,5,Off-Peak,15.97183099
+15/05/2024,WX1,Northwest To City Centre Via Motorway,IN,5:30:00,5,Morning,0,104,88,16,-338,-333,386,Low,5,Off-Peak,13.36153846

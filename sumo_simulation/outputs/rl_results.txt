@@ -1,0 +1,3 @@
+Average Queue Length: 21.75 vehicles
+Simulation Duration: 600 seconds
+Control Strategy: RL-Inspired

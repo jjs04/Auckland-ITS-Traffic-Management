@@ -1,0 +1,3 @@
+Average Queue Length: 44.42 vehicles
+Simulation Duration: 600 seconds
+Control Strategy: Fixed-Time
